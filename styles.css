@@ -881,8 +881,8 @@ nav ul li a:hover {
     }
 }
 .fade-in {
-    opacity: 0;
-    animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: transform, opacity;
 }
 
 /* Smooth delays for list items */
